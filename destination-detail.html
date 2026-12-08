@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination Itinerary | Sundarban Trails</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="sticky-top shadow-sm bg-white">
+    <nav class="navbar navbar-expand-lg navbar-light container py-3" aria-label="Main Navigation">
+      <a class="navbar-brand fw-bold text-success fs-4" href="index.html">🌿 Sundarban Trails</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages &amp; Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-4">
+    <nav aria-label="breadcrumb" class="mb-4">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" class="text-success">Home</a></li>
+        <li class="breadcrumb-item"><a href="destinations.html" class="text-success">Destinations</a></li>
+        <li class="breadcrumb-item active" aria-current="page" id="breadcrumbDest">Sundarbans Itinerary</li>
+      </ol>
+    </nav>
+
+    <article id="detailContent">
+      <div class="row g-4 align-items-center mb-4">
+        <div class="col-lg-6">
+          <img id="detailImg" src="https://images.unsplash.com/photo-1590603740183-980e7f6920eb?auto=format&fit=crop&w=900&q=80" class="img-fluid rounded shadow-sm" alt="Sundarbans mangrove forest landscape">
+        </div>
+        <div class="col-lg-6">
+          <span class="badge bg-success mb-2" id="detailRegion">Mangrove Forest</span>
+          <h1 class="fw-bold" id="detailTitle">The Sundarbans Eco-Safari</h1>
+          <p class="lead text-muted" id="detailSubtitle">3 Days / 2 Nights aboard a comfortable tourist vessel exploring Kotka, Kachikhali, and Karamjal.</p>
+          <p class="fs-4 fw-bold text-success" id="detailPrice">৳8,500 per person</p>
+          <a href="booking.html" class="btn btn-success btn-lg">Book This Tour</a>
+        </div>
+      </div>
+
+      <section class="mt-5">
+        <h2 class="fw-bold mb-3">Day-by-Day Itinerary</h2>
+        <div class="list-group shadow-sm" id="itineraryList">
+          <div class="list-group-item p-3">
+            <h3 class="h5 fw-bold text-success">Day 1: Dhaka to Khulna &amp; River Cruise</h3>
+            <p class="mb-0 text-muted">Morning arrival in Khulna, board the cruiser, enjoy welcome breakfast, and sail past Mongla Port toward Harbaria Eco-Tourism Center.</p>
+          </div>
+          <div class="list-group-item p-3">
+            <h3 class="h5 fw-bold text-success">Day 2: Kotka Wildlife Sanctuary &amp; Jamtola Beach</h3>
+            <p class="mb-0 text-muted">Early morning silent wooden boat canal ride for bird and deer watching, followed by a guided forest trail walk to Jamtola Sea Beach and evening BBQ dinner.</p>
+          </div>
+          <div class="list-group-item p-3">
+            <h3 class="h5 fw-bold text-success">Day 3: Karamjal Crocodile Breeding Center &amp; Return</h3>
+            <p class="mb-0 text-muted">Visit Karamjal wooden walkway and wildlife rescue center before cruising back to Khulna for the evening return bus to Dhaka.</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="bg-dark text-light py-4 mt-5">
+    <div class="container text-center">
+      <p class="small text-secondary mb-0">&copy; 2026 Sundarban Trails, Dhaka. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" class="btn btn-success rounded-circle shadow" aria-label="Scroll to top">&#8679;</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
